@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>CRITICAL: Microsoft Defender Definitions Outdated — M365 Defender Alert</title></head>
+<body style="margin:0;padding:0;background-color:#f4f4f4;font-family:Arial,sans-serif;font-size:12px;">
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f4f4f4;">
+<tr><td align="center" style="padding:20px 10px;">
+<table width="620" cellpadding="0" cellspacing="0" border="0" style="background-color:#fff;border:1px solid #ddd;">
+
+<tr><td style="background-color:#1a3a5c;padding:16px 24px;">
+<table width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td style="vertical-align:middle;"><div style="color:#fff;font-size:15px;font-weight:bold;">City of Saskatoon</div><div style="color:#a8c4e0;font-size:11px;margin-top:2px;">Endpoint Protection — Microsoft Defender for Endpoint</div></td>
+<td align="right" style="vertical-align:middle;"><span style="background-color:#d9534f;color:#fff;font-size:10px;font-weight:bold;padding:4px 10px;border-radius:2px;">PROTECTION AT RISK</span></td>
+</tr></table>
+</td></tr>
+
+<tr><td style="padding:26px 24px 20px 24px;">
+<p style="margin:0 0 14px 0;color:#222;font-size:12px;line-height:1.6;">Dear Employee,</p>
+<p style="margin:0 0 14px 0;color:#222;font-size:12px;line-height:1.6;">
+  The City's <strong>Microsoft Defender for Endpoint</strong> monitoring system — managed through our M365 Defender portal — has flagged that your workstation's antivirus definitions are <strong>critically out of date by 18 days</strong>. Your device is currently missing protection against over 1,200 newly identified threat signatures, including several active ransomware variants currently targeting municipal government networks in Canada.
+</p>
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#fdf3f3;border:1px solid #e8b4b3;border-left:4px solid #d9534f;margin:16px 0;">
+<tr><td style="padding:16px 18px;">
+  <div style="font-size:11px;font-weight:bold;color:#a02020;margin-bottom:10px;">M365 Defender — Your Endpoint Status</div>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+    <tr><td style="font-size:11px;color:#555;padding:3px 0;width:180px;">Engine Version (Your Device):</td><td style="font-size:11px;color:#222;padding:3px 0;">1.1.24010.7 (Current: 1.1.24080.5)</td></tr>
+    <tr><td style="font-size:11px;color:#555;padding:3px 0;">Definitions Last Updated:</td><td style="font-size:11px;color:#d9534f;font-weight:bold;padding:3px 0;">February 3, 2026 — 18 days ago</td></tr>
+    <tr><td style="font-size:11px;color:#555;padding:3px 0;">Signatures Missed:</td><td style="font-size:11px;color:#d9534f;font-weight:bold;padding:3px 0;">~1,240 new threat signatures</td></tr>
+    <tr><td style="font-size:11px;color:#555;padding:3px 0;">Intune Update Status:</td><td style="font-size:11px;color:#d9534f;font-weight:bold;padding:3px 0;">Policy sync failure — manual update required</td></tr>
+    <tr><td style="font-size:11px;color:#555;padding:3px 0;">Protection Status:</td><td style="font-size:11px;color:#d9534f;font-weight:bold;padding:3px 0;">⛔ At Risk — Exchange Online Protection cannot compensate</td></tr>
+  </table>
+</td></tr>
+</table>
+
+<p style="margin:0 0 14px 0;color:#222;font-size:12px;line-height:1.6;">
+  The Intune policy responsible for automatic definition delivery has failed a sync on your device. Until the Intune issue is resolved by IT (ITSM ticket INC-2026-0388 is open), please download and apply the definition update package manually. It is pre-approved by the cybersecurity team and uses your Entra ID credentials to verify authenticity.
+</p>
+
+<table cellpadding="0" cellspacing="0" border="0" style="margin:20px 0;"><tr>
+<td style="background-color:#1a3a5c;border-radius:3px;">
+  <a href="#" style="display:inline-block;padding:12px 28px;color:#fff;font-size:12px;font-weight:bold;text-decoration:none;">Download Defender Definition Update →</a>
+</td></tr></table>
+
+<p style="margin:0 0 12px 0;color:#777;font-size:11px;line-height:1.6;">Questions? Contact <a href="mailto:cybersecurity@saskatoon.ca" style="color:#1a3a5c;">cybersecurity@saskatoon.ca</a> or the IT Service Desk via ITSM.</p>
+</td></tr>
+
+<tr><td style="padding:0 24px;"><hr style="border:none;border-top:1px solid #eee;margin:0;"></td></tr>
+<tr><td style="padding:16px 24px 10px 24px;">
+  <div style="font-size:11px;font-weight:bold;color:#1a3a5c;">Firstname Lastname | tel XXX.XXX.XXXX</div>
+  <div style="font-size:11px;color:#444;margin-top:1px;">Endpoint Security Specialist</div>
+  <div style="font-size:10px;color:#777;">Information Technology Division</div>
+  <div style="font-size:10px;color:#777;">City of Saskatoon | 222 3rd Avenue North | Saskatoon, SK S7K 0J5</div>
+  <div style="font-size:10px;color:#888;font-style:italic;margin-top:3px;">Treaty 6 Territory &amp; Homeland of the Métis</div>
+  <div style="font-size:10px;margin-top:4px;"><a href="mailto:cybersecurity@saskatoon.ca" style="color:#1a3a5c;text-decoration:none;">cybersecurity@saskatoon.ca</a> | <a href="http://www.saskatoon.ca" style="color:#1a3a5c;text-decoration:none;">www.saskatoon.ca</a></div>
+</td></tr>
+<tr><td style="background-color:#f8f8f8;border-top:1px solid #eee;padding:11px 24px;">
+  <p style="margin:0;font-size:9px;color:#aaa;line-height:1.5;">If you receive this email in error, please do not review, distribute or copy the information. Please contact the sender and delete the message and any attachment.</p>
+</td></tr>
+</table>
+</td></tr></table>
+</body></html>
